@@ -19,7 +19,8 @@
     "Bizarre Deep Sea Fish Adaptations",
     "Bizarre Space Weather and Black Holes",
     "Deep Ocean Trenches and Monsters",
-    "Cryptids and Mythical Creatures Explained"
+    "Cryptids and Mythical Creatures Explained",
+    "Forbidden Archaeology Discoveries"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -778,10 +779,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    8558508,
-    15440318,
-    34343459,
-    39107546,
     37410264,
     15439756,
     8322047,
@@ -927,7 +924,11 @@
     8322047,
     7593613,
     6345049,
-    15440319
+    15440319,
+    8322043,
+    7593613,
+    6345049,
+    41269614
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1257,6 +1258,7 @@
       "Altitude Time Dilation"
     ],
     "Forbidden Archaeology Discoveries": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
