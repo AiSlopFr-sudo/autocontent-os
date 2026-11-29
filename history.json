@@ -22,7 +22,8 @@
     "Cryptids and Mythical Creatures Explained",
     "Forbidden Archaeology Discoveries",
     "Quantum Physics Oddities",
-    "Bizarre Historical Weather Events"
+    "Bizarre Historical Weather Events",
+    "Conspiracies That Turned Out To Be True"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -781,10 +782,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    6345049,
-    4883865,
-    8321927,
-    39107095,
     5983912,
     4841217,
     8321927,
@@ -930,7 +927,11 @@
     8321929,
     39107544,
     37410264,
-    15440319
+    15440319,
+    8322145,
+    40375833,
+    8558508,
+    4841217
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1274,6 +1275,7 @@
       "Altitude Time Dilation"
     ],
     "Conspiracies That Turned Out To Be True": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
