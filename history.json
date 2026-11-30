@@ -24,7 +24,8 @@
     "Quantum Physics Oddities",
     "Bizarre Historical Weather Events",
     "Conspiracies That Turned Out To Be True",
-    "Medical Oddities of the Human Body"
+    "Medical Oddities of the Human Body",
+    "Bizarre Body Modifications Through History"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -783,10 +784,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    8558508,
-    15440318,
-    8322047,
-    38787756,
     5636768,
     15439758,
     7034335,
@@ -932,7 +929,11 @@
     8321927,
     7593613,
     8558508,
-    41269614
+    41269614,
+    8322047,
+    39107095,
+    6345049,
+    15439746
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1347,6 +1348,7 @@
       "Altitude Time Dilation"
     ],
     "Bizarre Body Modifications Through History": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
