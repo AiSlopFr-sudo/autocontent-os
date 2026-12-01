@@ -26,7 +26,8 @@
     "Conspiracies That Turned Out To Be True",
     "Medical Oddities of the Human Body",
     "Bizarre Body Modifications Through History",
-    "Unsolved Deep Sea Mysteries"
+    "Unsolved Deep Sea Mysteries",
+    "Human Brain Psychology Hacks"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -785,10 +786,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    8558508,
-    4841217,
-    8321929,
-    39107546,
     6345049,
     4883865,
     8322043,
@@ -934,6 +931,10 @@
     7034335,
     39107095,
     6345049,
+    15439746,
+    8321929,
+    38787756,
+    5636768,
     15439746
   ],
   "topic_facts": {
@@ -1066,6 +1067,7 @@
       "Altitude Time Dilation"
     ],
     "Human Brain Psychology Hacks": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
