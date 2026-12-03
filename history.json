@@ -33,7 +33,8 @@
     "Lost Historical Treasures",
     "Unusual Animal Friendships and Behaviors",
     "Bizarre Planet Facts in our Solar System",
-    "Weird Animal Survival Tactics"
+    "Weird Animal Survival Tactics",
+    "Psychological Experiments That Went Too Far"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -793,10 +794,6 @@
   ],
   "used_pexels_ids": [
     10251032,
-    15439746,
-    8321929,
-    39107544,
-    10251032,
     15440318,
     34343459,
     39107095,
@@ -941,7 +938,11 @@
     8322145,
     39107544,
     8558508,
-    15440318
+    15440318,
+    8322145,
+    39107095,
+    5983912,
+    41269614
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1269,6 +1270,7 @@
       "Altitude Time Dilation"
     ],
     "Psychological Experiments That Went Too Far": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
