@@ -3,7 +3,8 @@
     "Forbidden Archaeology Discoveries",
     "Hidden Rooms in Famous Landmarks",
     "Microscopic Creatures and Insects",
-    "Medical Oddities of the Human Body"
+    "Medical Oddities of the Human Body",
+    "Bizarre Planet Facts in our Solar System"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -762,10 +763,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    6345049,
-    15439745,
-    34343459,
-    39407895,
     7253196,
     15439746,
     8321929,
@@ -911,7 +908,11 @@
     8321929,
     39107095,
     7253196,
-    41269614
+    41269614,
+    8321927,
+    36915013,
+    6345049,
+    15439745
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1098,6 +1099,7 @@
       "Altitude Time Dilation"
     ],
     "Bizarre Planet Facts in our Solar System": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
