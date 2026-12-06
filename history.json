@@ -6,7 +6,8 @@
     "Medical Oddities of the Human Body",
     "Bizarre Planet Facts in our Solar System",
     "Quantum Physics Oddities",
-    "Strange Laws That Still Exist Today"
+    "Strange Laws That Still Exist Today",
+    "Bizarre Psychological Illusion Hacks"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -766,10 +767,6 @@
   ],
   "used_pexels_ids": [
     10251032,
-    4883865,
-    8321927,
-    38787756,
-    10251032,
     15439746,
     8321927,
     7593613,
@@ -914,7 +911,11 @@
     8322043,
     39407895,
     6345049,
-    41269614
+    41269614,
+    8321929,
+    40375834,
+    37410264,
+    15439745
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1157,6 +1158,7 @@
       "Altitude Time Dilation"
     ],
     "Bizarre Psychological Illusion Hacks": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
