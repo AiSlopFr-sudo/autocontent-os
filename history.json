@@ -12,7 +12,8 @@
     "Weird Animal Survival Tactics",
     "Psychological Experiments That Went Too Far",
     "Unusual Animal Friendships and Behaviors",
-    "Lost Civilizations and Technologies"
+    "Lost Civilizations and Technologies",
+    "Extreme Earth Survival Stories"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -771,10 +772,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    5636768,
-    4841217,
-    8321929,
-    7593613,
     6345049,
     4841217,
     34343459,
@@ -920,7 +917,11 @@
     8322145,
     7593613,
     7253196,
-    15439756
+    15439756,
+    8321929,
+    40375833,
+    40326835,
+    41269614
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1244,6 +1245,7 @@
       "Altitude Time Dilation"
     ],
     "Extreme Earth Survival Stories": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
