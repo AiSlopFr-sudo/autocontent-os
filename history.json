@@ -14,7 +14,8 @@
     "Unusual Animal Friendships and Behaviors",
     "Lost Civilizations and Technologies",
     "Extreme Earth Survival Stories",
-    "Bizarre Deep Space Signals"
+    "Bizarre Deep Space Signals",
+    "Unsolved Deep Sea Mysteries"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -773,10 +774,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    6345049,
-    4841217,
-    34343459,
-    39107095,
     5636768,
     15439758,
     8321927,
@@ -922,7 +919,11 @@
     8321927,
     40375833,
     8558508,
-    15439746
+    15439746,
+    8321899,
+    39107095,
+    5983912,
+    15439756
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -992,6 +993,7 @@
       "Altitude Time Dilation"
     ],
     "Unsolved Deep Sea Mysteries": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
