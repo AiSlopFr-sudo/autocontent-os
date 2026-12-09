@@ -13,7 +13,8 @@
     "Psychological Experiments That Went Too Far",
     "Unusual Animal Friendships and Behaviors",
     "Lost Civilizations and Technologies",
-    "Extreme Earth Survival Stories"
+    "Extreme Earth Survival Stories",
+    "Bizarre Deep Space Signals"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -775,10 +776,6 @@
     6345049,
     4841217,
     34343459,
-    7593613,
-    6345049,
-    4841217,
-    34343459,
     39107095,
     5636768,
     15439758,
@@ -921,7 +918,11 @@
     8321929,
     40375833,
     40326835,
-    41269614
+    41269614,
+    8321927,
+    40375833,
+    8558508,
+    15439746
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1045,6 +1046,7 @@
       "Altitude Time Dilation"
     ],
     "Bizarre Deep Space Signals": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
