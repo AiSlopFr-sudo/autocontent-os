@@ -19,7 +19,8 @@
     "Unexplained Anomalies in the Sahara Desert",
     "Strange Historical Medical Treatments",
     "Weird Quantum Entanglement Experiments",
-    "Unexplained Natural Phenomena on Earth"
+    "Unexplained Natural Phenomena on Earth",
+    "Bizarre Space Weather and Black Holes"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -778,10 +779,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    6345049,
-    4841217,
-    34343459,
-    40375833,
     7253196,
     4883865,
     8322047,
@@ -927,6 +924,10 @@
     34343459,
     38787756,
     40326835,
+    15440318,
+    8322043,
+    40375833,
+    5983912,
     15440318
   ],
   "topic_facts": {
@@ -1309,6 +1310,7 @@
       "Altitude Time Dilation"
     ],
     "Bizarre Space Weather and Black Holes": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
