@@ -21,7 +21,8 @@
     "Weird Quantum Entanglement Experiments",
     "Unexplained Natural Phenomena on Earth",
     "Bizarre Space Weather and Black Holes",
-    "The Dark Side of Space Exploration"
+    "The Dark Side of Space Exploration",
+    "Bizarre Historical Weather Events"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -781,10 +782,6 @@
   ],
   "used_pexels_ids": [
     6345049,
-    15440319,
-    8322043,
-    7593613,
-    6345049,
     41269614,
     34343459,
     38787756,
@@ -929,7 +926,11 @@
     8322047,
     40375834,
     8558508,
-    15439746
+    15439746,
+    8321929,
+    39107095,
+    5636768,
+    15439756
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1233,6 +1234,7 @@
       "Altitude Time Dilation"
     ],
     "Bizarre Historical Weather Events": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
