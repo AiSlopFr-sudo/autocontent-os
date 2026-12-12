@@ -23,7 +23,8 @@
     "Bizarre Space Weather and Black Holes",
     "The Dark Side of Space Exploration",
     "Bizarre Historical Weather Events",
-    "Ancient Roman Engineering Secrets"
+    "Ancient Roman Engineering Secrets",
+    "Lost Historical Treasures"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -782,10 +783,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    8558508,
-    41269614,
-    8321929,
-    39107544,
     37410264,
     15440319,
     8322145,
@@ -931,7 +928,11 @@
     8321927,
     39107095,
     40326835,
-    15440319
+    15440319,
+    8322145,
+    39107544,
+    6345049,
+    15439746
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1367,6 +1368,7 @@
       "Altitude Time Dilation"
     ],
     "Lost Historical Treasures": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
