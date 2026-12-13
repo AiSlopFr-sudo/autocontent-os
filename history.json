@@ -24,7 +24,8 @@
     "The Dark Side of Space Exploration",
     "Bizarre Historical Weather Events",
     "Ancient Roman Engineering Secrets",
-    "Lost Historical Treasures"
+    "Lost Historical Treasures",
+    "Human Brain Psychology Hacks"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -783,10 +784,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    37410264,
-    15440319,
-    8322145,
-    40375833,
     8558508,
     4841217,
     8321927,
@@ -932,7 +929,11 @@
     8322145,
     39107544,
     6345049,
-    15439746
+    15439746,
+    34343459,
+    40375833,
+    6345049,
+    15439756
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1074,6 +1075,7 @@
       "Altitude Time Dilation"
     ],
     "Human Brain Psychology Hacks": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
