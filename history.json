@@ -28,7 +28,8 @@
     "Human Brain Psychology Hacks",
     "Deep Ocean Trenches and Monsters",
     "Bizarre Deep Sea Fish Adaptations",
-    "Lost Ancient Roman Technologies"
+    "Lost Ancient Roman Technologies",
+    "Weird Plant Survival and Defense Mechanisms"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -787,10 +788,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    6345049,
-    15439746,
-    8321929,
-    38787756,
     5636768,
     15439746,
     8321899,
@@ -936,7 +933,11 @@
     8321927,
     40375834,
     6345049,
-    15439746
+    15439746,
+    8322145,
+    40375833,
+    6345049,
+    15440318
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1107,6 +1108,7 @@
       "Altitude Time Dilation"
     ],
     "Weird Plant Survival and Defense Mechanisms": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
