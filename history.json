@@ -27,7 +27,8 @@
     "Lost Historical Treasures",
     "Human Brain Psychology Hacks",
     "Deep Ocean Trenches and Monsters",
-    "Bizarre Deep Sea Fish Adaptations"
+    "Bizarre Deep Sea Fish Adaptations",
+    "Lost Ancient Roman Technologies"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -788,10 +789,6 @@
   "used_pexels_ids": [
     6345049,
     15439746,
-    7034335,
-    39107095,
-    6345049,
-    15439746,
     8321929,
     38787756,
     5636768,
@@ -935,7 +932,11 @@
     8322043,
     39407895,
     8558508,
-    41269614
+    41269614,
+    8321927,
+    40375834,
+    6345049,
+    15439746
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1147,6 +1148,7 @@
       "Altitude Time Dilation"
     ],
     "Lost Ancient Roman Technologies": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
