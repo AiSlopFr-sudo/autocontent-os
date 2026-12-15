@@ -29,7 +29,8 @@
     "Deep Ocean Trenches and Monsters",
     "Bizarre Deep Sea Fish Adaptations",
     "Lost Ancient Roman Technologies",
-    "Weird Plant Survival and Defense Mechanisms"
+    "Weird Plant Survival and Defense Mechanisms",
+    "The Weirdest Patents Ever Granted"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -788,10 +789,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    5636768,
-    15439746,
-    8321899,
-    40375834,
     8558508,
     15439745,
     34343459,
@@ -937,7 +934,11 @@
     8322145,
     40375833,
     6345049,
-    15440318
+    15440318,
+    8321927,
+    40375834,
+    8558508,
+    15439746
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1025,6 +1026,7 @@
       "Altitude Time Dilation"
     ],
     "The Weirdest Patents Ever Granted": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
