@@ -33,7 +33,8 @@
     "The Weirdest Patents Ever Granted",
     "Bizarre Body Modifications Through History",
     "Cybersecurity and Digital Myths",
-    "Strange Medical Anomalies and Conditions"
+    "Strange Medical Anomalies and Conditions",
+    "Cryptids and Mythical Creatures Explained"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -793,10 +794,6 @@
   ],
   "used_pexels_ids": [
     6345049,
-    41269614,
-    8322047,
-    39107544,
-    6345049,
     15439756,
     8322145,
     39107544,
@@ -941,7 +938,11 @@
     34343459,
     38787756,
     5983912,
-    4841217
+    4841217,
+    8322047,
+    40375833,
+    6345049,
+    15440318
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1211,6 +1212,7 @@
       "Altitude Time Dilation"
     ],
     "Cryptids and Mythical Creatures Explained": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
