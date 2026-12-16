@@ -1,40 +1,6 @@
 {
   "topics": [
-    "Forbidden Archaeology Discoveries",
-    "Hidden Rooms in Famous Landmarks",
-    "Microscopic Creatures and Insects",
-    "Medical Oddities of the Human Body",
-    "Bizarre Planet Facts in our Solar System",
-    "Quantum Physics Oddities",
-    "Strange Laws That Still Exist Today",
-    "Bizarre Psychological Illusion Hacks",
-    "Conspiracies That Turned Out To Be True",
-    "Weird Animal Survival Tactics",
-    "Psychological Experiments That Went Too Far",
-    "Unusual Animal Friendships and Behaviors",
-    "Lost Civilizations and Technologies",
-    "Extreme Earth Survival Stories",
-    "Bizarre Deep Space Signals",
-    "Unsolved Deep Sea Mysteries",
-    "Unexplained Anomalies in the Sahara Desert",
-    "Strange Historical Medical Treatments",
-    "Weird Quantum Entanglement Experiments",
-    "Unexplained Natural Phenomena on Earth",
-    "Bizarre Space Weather and Black Holes",
-    "The Dark Side of Space Exploration",
-    "Bizarre Historical Weather Events",
-    "Ancient Roman Engineering Secrets",
-    "Lost Historical Treasures",
-    "Human Brain Psychology Hacks",
-    "Deep Ocean Trenches and Monsters",
-    "Bizarre Deep Sea Fish Adaptations",
-    "Lost Ancient Roman Technologies",
-    "Weird Plant Survival and Defense Mechanisms",
-    "The Weirdest Patents Ever Granted",
-    "Bizarre Body Modifications Through History",
-    "Cybersecurity and Digital Myths",
-    "Strange Medical Anomalies and Conditions",
-    "Cryptids and Mythical Creatures Explained"
+    "Bizarre Body Modifications Through History"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -793,10 +759,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    6345049,
-    15439756,
-    8322145,
-    39107544,
     8558508,
     15440318,
     8322145,
@@ -942,7 +904,11 @@
     8322047,
     40375833,
     6345049,
-    15440318
+    15440318,
+    7034335,
+    7593613,
+    40326835,
+    41269614
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1399,6 +1365,7 @@
       "Altitude Time Dilation"
     ],
     "Bizarre Body Modifications Through History": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
