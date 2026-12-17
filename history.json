@@ -2,7 +2,8 @@
   "topics": [
     "Bizarre Body Modifications Through History",
     "Strange Historical Medical Treatments",
-    "Ancient Roman Engineering Secrets"
+    "Ancient Roman Engineering Secrets",
+    "The Dark Side of Space Exploration"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -761,10 +762,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    10251032,
-    15439758,
-    8321929,
-    39107544,
     5636768,
     4841217,
     8321927,
@@ -910,7 +907,11 @@
     8321929,
     36915013,
     37410264,
-    15439758
+    15439758,
+    8322047,
+    39107544,
+    5636768,
+    15439745
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -970,6 +971,7 @@
       "Altitude Time Dilation"
     ],
     "The Dark Side of Space Exploration": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
