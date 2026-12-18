@@ -6,7 +6,8 @@
     "The Dark Side of Space Exploration",
     "Lost Ancient Roman Technologies",
     "Human Brain Psychology Hacks",
-    "Hidden Rooms in Famous Landmarks"
+    "Hidden Rooms in Famous Landmarks",
+    "Weird Plant Survival and Defense Mechanisms"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -765,10 +766,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    6345049,
-    15439745,
-    34343459,
-    40375834,
     7253196,
     15440319,
     8322043,
@@ -914,7 +911,11 @@
     8321927,
     7593613,
     8348130,
-    15439745
+    15439745,
+    8322145,
+    39107544,
+    7253196,
+    15440318
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1088,6 +1089,7 @@
       "Altitude Time Dilation"
     ],
     "Weird Plant Survival and Defense Mechanisms": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
