@@ -8,7 +8,8 @@
     "Human Brain Psychology Hacks",
     "Hidden Rooms in Famous Landmarks",
     "Weird Plant Survival and Defense Mechanisms",
-    "Unusual Animal Friendships and Behaviors"
+    "Unusual Animal Friendships and Behaviors",
+    "Bizarre Planet Facts in our Solar System"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -767,10 +768,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    6345049,
-    41269614,
-    8321929,
-    40375834,
     37410264,
     15439745,
     8321929,
@@ -916,7 +913,11 @@
     8322043,
     38787756,
     8558508,
-    4841217
+    4841217,
+    8321899,
+    39107544,
+    6345049,
+    15439746
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1120,6 +1121,7 @@
       "Altitude Time Dilation"
     ],
     "Bizarre Planet Facts in our Solar System": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
