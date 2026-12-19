@@ -11,7 +11,8 @@
     "Unusual Animal Friendships and Behaviors",
     "Bizarre Planet Facts in our Solar System",
     "Weird Animal Survival Tactics",
-    "Unsolved Deep Sea Mysteries"
+    "Unsolved Deep Sea Mysteries",
+    "Cybersecurity and Digital Myths"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -770,10 +771,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    8558508,
-    41269614,
-    8322047,
-    39107095,
     40326835,
     15439758,
     8322047,
@@ -919,7 +916,11 @@
     34343459,
     40375834,
     7253196,
-    4841217
+    4841217,
+    8321929,
+    39107544,
+    37410264,
+    41269614
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1154,6 +1155,7 @@
       "Altitude Time Dilation"
     ],
     "Cybersecurity and Digital Myths": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
