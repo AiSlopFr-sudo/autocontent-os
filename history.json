@@ -10,7 +10,8 @@
     "Weird Plant Survival and Defense Mechanisms",
     "Unusual Animal Friendships and Behaviors",
     "Bizarre Planet Facts in our Solar System",
-    "Weird Animal Survival Tactics"
+    "Weird Animal Survival Tactics",
+    "Unsolved Deep Sea Mysteries"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -769,10 +770,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    7253196,
-    15439746,
-    34343459,
-    39408072,
     8558508,
     41269614,
     8322047,
@@ -918,7 +915,11 @@
     8321929,
     39107095,
     40326835,
-    15439746
+    15439746,
+    34343459,
+    40375834,
+    7253196,
+    4841217
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -994,6 +995,7 @@
       "Altitude Time Dilation"
     ],
     "Unsolved Deep Sea Mysteries": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
