@@ -13,7 +13,8 @@
     "Weird Animal Survival Tactics",
     "Unsolved Deep Sea Mysteries",
     "Cybersecurity and Digital Myths",
-    "Deep Ocean Trenches and Monsters"
+    "Deep Ocean Trenches and Monsters",
+    "Microscopic Creatures and Insects"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -773,10 +774,6 @@
   ],
   "used_pexels_ids": [
     7253196,
-    15440318,
-    8322145,
-    7593613,
-    7253196,
     15439756,
     8321929,
     40375833,
@@ -921,7 +918,11 @@
     8321927,
     39107544,
     6345049,
-    15440319
+    15440319,
+    8322043,
+    40375833,
+    7253196,
+    15439746
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1026,6 +1027,7 @@
       "Altitude Time Dilation"
     ],
     "Microscopic Creatures and Insects": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
