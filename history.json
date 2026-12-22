@@ -17,7 +17,8 @@
     "Microscopic Creatures and Insects",
     "Unexplained Anomalies in the Sahara Desert",
     "Forbidden Archaeology Discoveries",
-    "The Weirdest Patents Ever Granted"
+    "The Weirdest Patents Ever Granted",
+    "Strange Medical Anomalies and Conditions"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -776,10 +777,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    5983912,
-    15439756,
-    34343459,
-    39407895,
     10251032,
     15439746,
     7034335,
@@ -925,7 +922,11 @@
     8322145,
     40375833,
     6345049,
-    15440318
+    15440318,
+    8322047,
+    39107544,
+    5983912,
+    41269614
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1220,6 +1221,7 @@
       "Altitude Time Dilation"
     ],
     "Strange Medical Anomalies and Conditions": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
