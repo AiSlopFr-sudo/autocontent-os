@@ -27,7 +27,8 @@
     "Bizarre Deep Sea Fish Adaptations",
     "Medical Oddities of the Human Body",
     "Bizarre Psychological Illusion Hacks",
-    "Conspiracies That Turned Out To Be True"
+    "Conspiracies That Turned Out To Be True",
+    "Unexplained Natural Phenomena on Earth"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -787,10 +788,6 @@
   ],
   "used_pexels_ids": [
     6345049,
-    15439756,
-    8322047,
-    36915013,
-    6345049,
     15439758,
     8322043,
     39407895,
@@ -935,7 +932,11 @@
     8321927,
     38787756,
     37410264,
-    4841217
+    4841217,
+    8321927,
+    39107095,
+    6345049,
+    15439758
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1101,6 +1102,7 @@
       "Altitude Time Dilation"
     ],
     "Unexplained Natural Phenomena on Earth": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
