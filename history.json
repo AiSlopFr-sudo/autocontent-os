@@ -28,7 +28,8 @@
     "Medical Oddities of the Human Body",
     "Bizarre Psychological Illusion Hacks",
     "Conspiracies That Turned Out To Be True",
-    "Unexplained Natural Phenomena on Earth"
+    "Unexplained Natural Phenomena on Earth",
+    "Quantum Physics Oddities"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -787,10 +788,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    6345049,
-    15439758,
-    8322043,
-    39407895,
     8558508,
     41269614,
     8321927,
@@ -936,7 +933,11 @@
     8321927,
     39107095,
     6345049,
-    15439758
+    15439758,
+    8321929,
+    40375833,
+    7253196,
+    4841217
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1132,6 +1133,7 @@
       "Altitude Time Dilation"
     ],
     "Quantum Physics Oddities": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
