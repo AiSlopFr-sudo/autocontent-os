@@ -1,6 +1,7 @@
 {
   "topics": [
-    "Quantum Physics Oddities"
+    "Quantum Physics Oddities",
+    "Cybersecurity and Digital Myths"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -759,10 +760,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    5983912,
-    4841217,
-    8322047,
-    40375833,
     6345049,
     15440318,
     7034335,
@@ -908,7 +905,11 @@
     29280252,
     39107546,
     5636768,
-    15440318
+    15440318,
+    34343459,
+    40375833,
+    40326835,
+    41269614
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1153,6 +1154,7 @@
       "Altitude Time Dilation"
     ],
     "Cybersecurity and Digital Myths": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
