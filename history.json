@@ -5,7 +5,8 @@
     "Extreme Earth Survival Stories",
     "Cryptids and Mythical Creatures Explained",
     "The Dark Side of Space Exploration",
-    "Bizarre Space Weather and Black Holes"
+    "Bizarre Space Weather and Black Holes",
+    "Unsolved Deep Sea Mysteries"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -765,10 +766,6 @@
   ],
   "used_pexels_ids": [
     5636768,
-    15439745,
-    8321927,
-    7593613,
-    5636768,
     15439756,
     8321927,
     7593613,
@@ -913,7 +910,11 @@
     8322043,
     38787756,
     5983912,
-    15440318
+    15440318,
+    8322043,
+    7593613,
+    7253196,
+    15439745
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -993,6 +994,7 @@
       "Altitude Time Dilation"
     ],
     "Unsolved Deep Sea Mysteries": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
