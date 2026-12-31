@@ -10,7 +10,8 @@
     "Weird Plant Survival and Defense Mechanisms",
     "Bizarre Psychological Illusion Hacks",
     "Weird Animal Survival Tactics",
-    "Psychological Experiments That Went Too Far"
+    "Psychological Experiments That Went Too Far",
+    "Forbidden Archaeology Discoveries"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -769,10 +770,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    8558508,
-    4841217,
-    8321899,
-    39107544,
     6345049,
     15439746,
     8321929,
@@ -918,7 +915,11 @@
     29280252,
     39407895,
     8558508,
-    15439756
+    15439756,
+    8322047,
+    39408072,
+    8348130,
+    4841217
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1319,6 +1320,7 @@
       "Altitude Time Dilation"
     ],
     "Forbidden Archaeology Discoveries": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
