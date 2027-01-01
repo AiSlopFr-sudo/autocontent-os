@@ -12,7 +12,8 @@
     "Weird Animal Survival Tactics",
     "Psychological Experiments That Went Too Far",
     "Forbidden Archaeology Discoveries",
-    "Unexplained Natural Phenomena on Earth"
+    "Unexplained Natural Phenomena on Earth",
+    "Strange Laws That Still Exist Today"
   ],
   "facts": [
     "Altitude Time Dilation",
@@ -771,10 +772,6 @@
     "Did you know time actually passes faster the higher you are from sea level? Your head ages fractionally faster than your feet! Subscribe for more insane facts!"
   ],
   "used_pexels_ids": [
-    40326835,
-    15439746,
-    34343459,
-    40375834,
     7253196,
     4841217,
     8321929,
@@ -920,7 +917,11 @@
     8321899,
     39407895,
     5636768,
-    41269614
+    41269614,
+    34343459,
+    40375834,
+    8558508,
+    15439746
   ],
   "topic_facts": {
     "Unusual Animal Friendships and Behaviors": [
@@ -1046,6 +1047,7 @@
       "Altitude Time Dilation"
     ],
     "Strange Laws That Still Exist Today": [
+      "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
       "Altitude Time Dilation",
